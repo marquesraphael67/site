@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrocsMyLife - Moda Premium</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+
+    <script src="js/script.js"></script>
+
+    <header>
+        <div class="container">
+            <div class="logo-section">
+                <h1>CrocsMyLife</h1>
+                <p>Moda Premium para Todos os Estilos</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active" data-page="inicio">Início</a></li>
+                    <li><a href="#" data-page="masculino">Masculino</a></li>
+                    <li><a href="#" data-page="feminino">Feminino</a></li>
+                    <li><a href="#" data-page="unisex">Unisex</a></li>
+                    <li><a href="#" data-page="acessorios">Acessórios</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        <div class="container">
+            <h2 class="page-title" id="page-title">Produtos em Destaque</h2>
+            <div class="products-grid" id="products-container">
+                <!-- Os produtos serão carregados aqui via JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Ícone do Carrinho -->
+    <div class="cart-icon" id="cart-icon">
+        <span>🛒</span>
+        <span class="cart-count" id="cart-count">0</span>
+    </div>
+
+    <!-- Modal do Carrinho -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2 class="cart-title">Seu Carrinho</h2>
+                <button class="close-cart" id="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Itens do carrinho serão adicionados aqui -->
+            </div>
+            <div class="cart-total">
+                Total: R$ <span id="cart-total">0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Continuar Compra no WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CrocsMyLife</h3>
+                    <p>Moda de qualidade para todos os gostos e estilos. Encontre o look perfeito para qualquer ocasião.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>Email: CrocsMyLife@gmail.com</p>
+                    <p>Telefone: (18) 99704-2147</p>
+                </div>
+                <div class="footer-section">
+    <h3>Siga-nos</h3>
+    <div class="social-links">
+        <a href="https://www.instagram.com" class="social-link">
+            <img src="img/download.jpeg" alt="Instagram" class="social-icon">
+        </a>
+        <a href="https://api.whatsapp.com/send/?phone=5518997042147&text=Ol%C3%A1%2C+gostaria+de+fazer+um+pedido%3A%0A%0A-+Crocs+Roxo+%28Quantidade%3A+1%29+-+R%24+299.90%0A%0ATotal%3A+R%24+299.90%0A%0APor+favor%2C+confirme+meu+pedido%21&type=phone_number&app_absent=0" class="whatsapp">
+            <img src="img/whats.webp" alt="WhatsApp" class="social-icon">
+        </a>
+        <a href="#" class="social-link">
+            <img src="img/facebook-icon.jpg" alt="Facebook" class="social-icon">
+        </a>
+    </div>
+</div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 StyleDark. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
